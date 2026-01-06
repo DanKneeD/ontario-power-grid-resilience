@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.1">
+<Document>
+    <name><![CDATA[List of generating stations in Ontario]]></name>
+    <open>1</open>
+    <Folder>
+        <name><![CDATA[Nuclear]]></name>
+        <open>1</open>
+        <Placemark>
+            <name><![CDATA[Bruce]]></name>
+            <Point>
+                <coordinates>-81.5994444444444,44.3252777777778,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-1">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Darlington]]></name>
+            <Point>
+                <coordinates>-78.7197222222222,43.8727777777778,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-2">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Pickering]]></name>
+            <Point>
+                <coordinates>-79.0658333333333,43.8116666666667,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-3">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+    </Folder>
+    <Folder>
+        <name><![CDATA[Fossil fuel]]></name>
+        <open>1</open>
+        <Placemark>
+            <name><![CDATA[Essar]]></name>
+            <Point>
+                <coordinates>-84.3588888888889,46.5225,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#Fossil_fuel">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[#5]]></name>
+            <Point>
+                <coordinates>-76.8525,44.1461111111111,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-23">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+    </Folder>
+    <Folder>
+        <name><![CDATA[Biomass]]></name>
+        <open>1</open>
+        <Placemark>
+            <name><![CDATA[#6]]></name>
+            <Point>
+                <coordinates>-91.5708333333333,48.8380555555556,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#Biomass">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+    </Folder>
+    <Folder>
+        <name><![CDATA[Hydroelectric]]></name>
+        <open>1</open>
+        <Placemark>
+            <name><![CDATA[635294 Generating Station]]></name>
+            <Point>
+                <coordinates>-80.3058333333333,48.4252777777778,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#Hydroelectric">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Abitibi Canyon]]></name>
+            <Point>
+                <coordinates>-81.5708333333333,49.8777777777778,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-45">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Aguasabon Station]]></name>
+            <Point>
+                <coordinates>-87.1122222222222,48.7925,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-0">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Alexander Station]]></name>
+            <Point>
+                <coordinates>-88.3491666666667,49.1505555555556,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-1">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Andrew Generating Station]]></name>
+            <Point>
+                <coordinates>-84.3472222222222,46.5144444444444,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-2">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Appleton Hydroelectric Dam]]></name>
+            <Point>
+                <coordinates>-88.4097222222222,44.2536111111111,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-48">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Arnprior Station]]></name>
+            <Point>
+                <coordinates>-76.3477777777778,45.4188888888889,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-TransAlta_26-2">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Barrett Chute]]></name>
+            <Point>
+                <coordinates>-76.7600155,45.2452829,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-3">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Bracebridge Falls]]></name>
+            <Point>
+                <coordinates>-79.3085083,45.0386875,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-6">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Burk's Falls]]></name>
+            <Point>
+                <coordinates>-79.4115669,45.6194218,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-56">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Chat Falls]]></name>
+            <Point>
+                <coordinates>-76.2383333333333,45.475,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-62">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Chenaux]]></name>
+            <Point>
+                <coordinates>-76.6736698,45.5849116,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-67">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[DeCew Falls I]]></name>
+            <Point>
+                <coordinates>-79.2640185,43.1185199,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-10">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[DeCew Falls II]]></name>
+            <Point>
+                <coordinates>-79.2613578,43.1190055,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-69">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Des Joachims]]></name>
+            <Point>
+                <coordinates>-77.695785,46.181108,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-70">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[High Falls]]></name>
+            <Point>
+                <coordinates>-79.3030661,45.0887723,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-StCatsHydro_75-0">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Hound Chute]]></name>
+            <Point>
+                <coordinates>-79.6975172,47.3052004,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-WAWA_60-2">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Lower Notch]]></name>
+            <Point>
+                <coordinates>-79.4541389,47.1390412,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-82">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Matabitchuan]]></name>
+            <Point>
+                <coordinates>-79.4947261,47.1232496,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-29">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Otter Rapids]]></name>
+            <Point>
+                <coordinates>-81.635499,50.1810755,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-ACH_LP_58-4">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Otto Holden]]></name>
+            <Point>
+                <coordinates>-78.7286111111111,46.3783333333333,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-35">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[R.H. Saunders]]></name>
+            <Point>
+                <coordinates>-74.7928619,45.0077171,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-36">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Ragged Chute]]></name>
+            <Point>
+                <coordinates>-79.6724546,47.2763575,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Ottawa_50-7">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Rankine (decommissioned)]]></name>
+            <Point>
+                <coordinates>-79.0787,43.0745,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-Decommissioned_87-0">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Sir Adam Beck I]]></name>
+            <Point>
+                <coordinates>-79.0444851,43.149094,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-43">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Sir Adam Beck II]]></name>
+            <Point>
+                <coordinates>-79.0445924,43.1458533,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-90">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Sir Adam Beck PGS]]></name>
+            <Point>
+                <coordinates>-79.0599561,43.1444756,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-91">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Stewartville]]></name>
+            <Point>
+                <coordinates>-76.5066433,45.4070902,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-WAWA_60-8">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[#35]]></name>
+            <Point>
+                <coordinates>-81.5212,46.3156,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-WAWA_60-9">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Wawaitin]]></name>
+            <Point>
+                <coordinates>-81.4856386,48.3439566,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-vale_86-1">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Wilson's Falls]]></name>
+            <Point>
+                <coordinates>-79.3105012,45.0623477,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-OPG_Map_46-49">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+    </Folder>
+    <Folder>
+        <name><![CDATA[Wind]]></name>
+        <open>1</open>
+        <Placemark>
+            <name><![CDATA[Melancthon EcoPower Centre]]></name>
+            <Point>
+                <coordinates>-80.2708333333333,44.1,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-Canadian_Wind_Energy_Association_98-0">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Chatham Wind Farm]]></name>
+            <Point>
+                <coordinates>-82.4,42.2333333333333,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-Canadian_Wind_Energy_Association_98-4">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[WindShare]]></name>
+            <Point>
+                <coordinates>-79.4248055555556,43.6304166666667,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-105">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Enbridge Ontario Wind Farm]]></name>
+            <Point>
+                <coordinates>-81.4588888888889,44.3388888888889,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-121">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+        <Placemark>
+            <name><![CDATA[Wolfe Island Wind Project]]></name>
+            <Point>
+                <coordinates>-76.4666666666667,44.1666666666667,0</coordinates>
+            </Point>
+            <Snippet></Snippet>
+            <description><![CDATA[<br>Source: Wikipedia article <a href="https://en.wikipedia.org/wiki/List_of_generating_stations_in_Ontario#cite_ref-122">List of generating stations in Ontario</a>]]></description>
+        </Placemark>
+    </Folder>
+</Document>
+</kml>

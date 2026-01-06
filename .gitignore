@@ -1,0 +1,11 @@
+# QGIS
+*.qgd
+*.qgs~
+*.qgz~
+.qgis/
+
+# OS junk
+.DS_Store
+
+# Temporary outputs
+/maps/tmp/
